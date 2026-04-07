@@ -1,0 +1,13 @@
+com\medshop\api\ShopController.class
+com\medshop\legacy\Product.class
+com\medshop\dto\CheckoutResponse.class
+com\medshop\legacy\ProductDAO.class
+com\medshop\legacy\CartItem.class
+com\medshop\dto\CheckoutRequest.class
+com\medshop\legacy\BillCalculator.class
+com\medshop\legacy\OrderDAO.class
+com\medshop\legacy\CartDAO.class
+com\medshop\BackendApplication.class
+com\medshop\service\ShopService.class
+com\medshop\legacy\DBConnection.class
+com\medshop\api\GlobalExceptionHandler.class

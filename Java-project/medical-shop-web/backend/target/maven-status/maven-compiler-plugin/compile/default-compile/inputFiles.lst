@@ -1,0 +1,13 @@
+C:\Deepika\Java-project\medical-shop-web\backend\src\main\java\com\medshop\api\GlobalExceptionHandler.java
+C:\Deepika\Java-project\medical-shop-web\backend\src\main\java\com\medshop\api\ShopController.java
+C:\Deepika\Java-project\medical-shop-web\backend\src\main\java\com\medshop\BackendApplication.java
+C:\Deepika\Java-project\medical-shop-web\backend\src\main\java\com\medshop\dto\CheckoutRequest.java
+C:\Deepika\Java-project\medical-shop-web\backend\src\main\java\com\medshop\dto\CheckoutResponse.java
+C:\Deepika\Java-project\medical-shop-web\backend\src\main\java\com\medshop\legacy\BillCalculator.java
+C:\Deepika\Java-project\medical-shop-web\backend\src\main\java\com\medshop\legacy\CartDAO.java
+C:\Deepika\Java-project\medical-shop-web\backend\src\main\java\com\medshop\legacy\CartItem.java
+C:\Deepika\Java-project\medical-shop-web\backend\src\main\java\com\medshop\legacy\DBConnection.java
+C:\Deepika\Java-project\medical-shop-web\backend\src\main\java\com\medshop\legacy\OrderDAO.java
+C:\Deepika\Java-project\medical-shop-web\backend\src\main\java\com\medshop\legacy\Product.java
+C:\Deepika\Java-project\medical-shop-web\backend\src\main\java\com\medshop\legacy\ProductDAO.java
+C:\Deepika\Java-project\medical-shop-web\backend\src\main\java\com\medshop\service\ShopService.java

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Medical Shop</title>
+  <link rel="stylesheet" href="/styles.css"/>
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">💊</div>
+      <div>
+        <div class="title">Medical Shop</div>
+        <div class="subtitle">Human & Pet Medicines</div>
+      </div>
+    </div>
+
+    <nav class="tabs">
+      <button class="tab active" data-tab="shop" type="button">Shop</button>
+      <button class="tab" data-tab="cart" type="button">Cart</button>
+      <button class="tab" data-tab="orders" type="button">Orders</button>
+    </nav>
+
+    <div class="top-actions">
+      <button id="themeToggle" class="btn ghost" type="button">🌙 Dark</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="toast" class="toast hidden"></section>
+
+    <!-- SHOP -->
+    <section class="panel" id="panel-shop">
+      <div class="panel-head">
+        <div>
+          <h2>Products</h2>
+          <p class="muted">Browse all medicines. Filter by category instantly.</p>
+        </div>
+
+        <div class="controls">
+          <div class="filter-group">
+            <button class="filter-btn active" data-filter="ALL" type="button">All</button>
+            <button class="filter-btn" data-filter="HUMAN" type="button">Human</button>
+            <button class="filter-btn" data-filter="PET" type="button">Pet</button>
+          </div>
+          <input id="searchInput" type="text" placeholder="Search medicine..." />
+        </div>
+      </div>
+
+      <div class="card pad">
+        <div class="shop-toolbar">
+          <div class="hint muted small">
+            Tip: Low stock shows a warning. Out of stock disables “Add”.
+          </div>
+        </div>
+
+        <div id="productsGrid" class="grid-products"></div>
+      </div>
+    </section>
+
+    <!-- CART -->
+    <section class="panel hidden" id="panel-cart">
+      <div class="panel-head">
+        <div>
+          <h2>Your Cart</h2>
+          <p class="muted">Review items and confirm before payment.</p>
+        </div>
+        <div class="controls">
+          <button id="clearCartBtn" class="btn danger" type="button">Clear Cart</button>
+          <button id="cartRefreshBtn" class="btn" type="button">Refresh</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <table class="table">
+          <thead>
+            <tr>
+              <th style="width:90px;">ID</th>
+              <th>Name</th>
+              <th style="width:120px;">Price</th>
+              <th style="width:110px;">Qty</th>
+              <th style="width:140px;">Total</th>
+            </tr>
+          </thead>
+          <tbody id="cartBody"></tbody>
+          <tfoot>
+            <tr>
+              <td colspan="4" class="right strong">Grand Total</td>
+              <td class="strong" id="cartTotal">₹0.00</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+
+      <div class="cart-actions">
+        <button id="confirmOrderBtn" class="btn primary" type="button">Confirm Order</button>
+      </div>
+    </section>
+
+    <!-- CHECKOUT -->
+    <section class="panel hidden" id="panel-checkout">
+      <div class="panel-head">
+        <div>
+          <h2>Checkout & Payment</h2>
+          <p class="muted">Apply coupon and place order.</p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="card pad">
+          <h3>Order Summary</h3>
+          <div class="row">
+            <span class="muted">Cart Total</span>
+            <span class="strong" id="sumTotal">₹0.00</span>
+          </div>
+          <div class="row">
+            <span class="muted">Discount</span>
+            <span class="strong" id="sumDiscount">₹0.00</span>
+          </div>
+          <div class="row big">
+            <span class="muted">Final Amount</span>
+            <span class="strong" id="sumFinal">₹0.00</span>
+          </div>
+        </div>
+
+        <div class="card pad">
+          <h3>Payment</h3>
+
+          <label class="label">Mode</label>
+          <select id="checkoutType">
+            <option value="HUMAN">HUMAN</option>
+            <option value="PET">PET</option>
+          </select>
+
+          <label class="label">Coupon</label>
+          <input id="couponInput" placeholder="MED10 / MED20 / PET5 / NO" />
+
+          <button id="checkoutBtn" class="btn primary full" type="button">Place Order</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORDERS -->
+     <section class="panel hidden" id="panel-orders">
+  <div class="panel-head">
+    <div>
+      <h2>Previous Orders</h2>
+      <p class="muted">Review your earlier purchases.</p>
+    </div>
+    <div class="controls">
+      <button id="ordersRefreshBtn" class="btn" type="button">Refresh</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Order ID</th>
+          <th>Total</th>
+          <th>Discount</th>
+          <th>Final Amount</th>
+          <th>Date</th>
+        </tr>
+      </thead>
+      <tbody id="ordersBody"></tbody>
+    </table>
+  </div>
+</section>
+</main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
